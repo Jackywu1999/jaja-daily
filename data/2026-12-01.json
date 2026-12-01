@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-01",
+  "generated_at": "2026-12-01T19:25:32.878742+08:00",
+  "category": "餐饮零售 & AI科技",
+  "total": 10,
+  "editor_note": "今天共精选 10 条。餐饮零售板块：AI杀入小红书：不出门、花9块6，“AI等话题值得关注；AI科技板块：5:4:1落定，外卖大战进入“非餐时间”等动态持续发酵。",
+  "items": [
+    {
+      "title": "AI杀入小红书：不出门、花9块6，“AI探店博主”是怎么悄悄起号赚钱的？",
+      "url": "https://www.tmtpost.com/8223342.html",
+      "source": "钛媒体",
+      "source_icon": "🟠",
+      "summary": "探店到底要不要真实？",
+      "tag": "电商",
+      "id": 1
+    },
+    {
+      "title": "5:4:1落定，外卖大战进入“非餐时间”",
+      "url": "https://www.tmtpost.com/8223319.html",
+      "source": "钛媒体",
+      "source_icon": "🟠",
+      "summary": "此次外卖大战将以“补贴”开启，以“非餐增长”收尾。",
+      "tag": "AI产品",
+      "id": 2
+    },
+    {
+      "title": "助力 AI 管控：英伟达推出 Model Risk Bench 模型风险评估套件",
+      "url": "https://www.ithome.com/1/035/210.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "英伟达宣布推出Model Risk Bench工具集。该项目基于英伟达与微软此前在风险管理和模型评估领域的联合研究成果，并吸纳了行业生态合作伙伴的贡献，旨在帮助开发者和企业识别AI模型潜在风险、评估风…",
+      "tag": "大模型",
+      "id": 3
+    },
+    {
+      "title": "消息称三星开发端侧 AI 用 zNAND-O 存储，拟采用 400 层以上 V10 NAND",
+      "url": "https://www.ithome.com/1/035/201.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "三星电子正开发面向端侧AI 的下一代存储解决方案zNAND-O，计划采用拥有400 层以上堆叠结构的 V10NAND 闪存。",
+      "tag": "AI产品",
+      "id": 4
+    },
+    {
+      "title": "【IT之家开箱】机械革命翼龙 15 Air 图赏：“薄肌版”电竞本，颜值依旧在线",
+      "url": "https://www.ithome.com/1/035/196.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "今年8 月 30日，继耀世15 Air发售一个半月之后，机械革命再次推出了主打轻薄便携和高颜值设计的翼龙15Air，IT之家最近拿到了这款机器，接下来就给大家带来它的开箱图赏。",
+      "tag": "AI产品",
+      "id": 5
+    },
+    {
+      "title": "从「存起来」到「跑起来」：如何用 AI 卡片工作台盘活你的旧笔记？",
+      "url": "https://sspai.com/post/119669",
+      "source": "少数派",
+      "source_icon": "🔵",
+      "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。",
+      "tag": "AI产品",
+      "id": 6
+    },
+    {
+      "title": "梁文锋加快布局物理 AI，DeepSeek 被曝小规模招聘具身智能人才",
+      "url": "https://www.ithome.com/1/035/296.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "有猎头人士透露DeepSeek团队正在招聘具身智能方向人才，岗位“除了模型，也有本体层面的”。招聘消息在 11月中旬流出，但DeepSeek官网投递通道暂未出现相关岗位，目前并未大范围推进。",
+      "tag": "大模型",
+      "id": 7
+    },
+    {
+      "title": "英伟达 Cerebras 牵手，共推异构 AI 推理算力组合",
+      "url": "https://www.ithome.com/1/035/216.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "Cerebras Systems、NVIDIA（英伟达）当地时间今日宣布展开多年期战略合作，将两家企业的加速计算硬件以及NVIDIA Dynamo开源推理框架相结合，分解推理任务至最适芯片。",
+      "tag": "大模型",
+      "id": 8
+    },
+    {
+      "title": "英伟达联合供应链伙伴扩大美国制造：计划在美生产 5000 亿美元算力基础设施，提供超 30 万个岗位",
+      "url": "https://www.ithome.com/1/035/218.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "当地时间12 月 1日，英伟达在GTC大会上宣布，将与多家供应链合作伙伴扩大美国计算系统及零部件生产，计划在当地生产价值最高5,000亿美元",
+      "tag": "AI投融资",
+      "id": 9
+    },
+    {
+      "title": "具身智能挤了一年泡沫，还剩什么？",
+      "url": "https://www.tmtpost.com/8224024.html",
+      "source": "钛媒体",
+      "source_icon": "🟠",
+      "summary": "已有30家公司倒下，接下来只会更多。",
+      "tag": "机器人",
+      "id": 10
+    }
+  ]
+}
