@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-03",
+  "generated_at": "2026-12-03T01:58:03.460685+08:00",
+  "category": "餐饮零售 & AI科技",
+  "total": 10,
+  "editor_note": "今天共精选 10 条。餐饮零售板块：试水付费会员，TikTok Shop走向等话题值得关注；AI科技板块：OpenAI 向更多 ChatGPT 用等动态持续发酵。",
+  "items": [
+    {
+      "title": "试水付费会员，TikTok Shop走向传统电商腹地",
+      "url": "https://www.tmtpost.com/8225708.html",
+      "source": "钛媒体",
+      "source_icon": "🟠",
+      "summary": "试水付费会员，TikTok Shop走向传统电商腹地",
+      "tag": "电商",
+      "id": 1
+    },
+    {
+      "title": "北京朝阳合生汇，餐饮名利场的生存图鉴",
+      "url": "https://www.tmtpost.com/8226165.html",
+      "source": "钛媒体",
+      "source_icon": "🟠",
+      "summary": "如何抓住稍纵即逝的客流量？",
+      "tag": "餐饮动态",
+      "id": 2
+    },
+    {
+      "title": "OpenAI 向更多 ChatGPT 用户开放 Dots 智能体，ChatGPT 移动端将新增专属入口",
+      "url": "https://www.ithome.com/1/036/035.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "OpenAI正在向 ChatGPT Plus订阅用户 、企业版用户及欧洲地区用户开放 Dots智能体 ，未来ChatGPT移动版应用将迎来重新设计，让用户能更方便地访问 Dots。",
+      "tag": "大模型",
+      "id": 3
+    },
+    {
+      "title": "Anthropic 与亚马逊推出 Claude Managed Agents，支持在 AWS 环境中运行自主 AI 智能体",
+      "url": "https://www.ithome.com/1/036/008.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "亚马逊AWS今天宣布，AmazonBedrock 现已联合Anthropic推出 Claude ManagedAgents 全托管服务，用户可在信任的AWS 环境中运行 Claude智能体。",
+      "tag": "大模型",
+      "id": 4
+    },
+    {
+      "title": "字节：近期火山 AI 版权商业化平台会上架近百个 IP，如李连杰及其经典动作电影、英皇金曲 MV、TVB 经典电视剧、动漫等",
+      "url": "https://www.ithome.com/1/036/003.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "字节火山引擎今日宣布，火山AI版权商业化平台正式推出“版权安全沙箱”。 据介绍，企业可以基于 Seedance、Seedream等模型制作经授权的商业化 IP 内容：通过标准化产品一站式完成IP遴选、…",
+      "tag": "AI产品",
+      "id": 5
+    },
+    {
+      "title": "从「存起来」到「跑起来」：如何用 AI 卡片工作台盘活你的旧笔记？",
+      "url": "https://sspai.com/post/119669",
+      "source": "少数派",
+      "source_icon": "🔵",
+      "summary": "Matrix首页推荐Matrix是少数派的写作社区，我们主张分享真实的产品体验，有实用价值的经验与思考。我们会不定期挑选Matrix最优质的文章，展示来自用户的最真实的体验和观点。",
+      "tag": "AI产品",
+      "id": 6
+    },
+    {
+      "title": "男子与 Claude 聊天时扬言要炸毁 Anthropic 总部，FBI 跨国通知韩国警方出动",
+      "url": "https://www.ithome.com/1/036/048.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "当地时间12 月 2日，韩国警方出动警员前往京畿道南杨州市一名男子的公寓，并安排特警待命。这名 40 多岁的男子于 11 月 24日与Claude对话时，由于不满Claude给出的答案，宣称自己将炸毁…",
+      "tag": "大模型",
+      "id": 7
+    },
+    {
+      "title": "欧盟 AI 脱衣禁令今日起生效，违规最高罚款 3500 万欧元或年营业额的 7%",
+      "url": "https://www.ithome.com/1/036/046.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "欧盟《人工智能法案》（AIAct）针对 AI脱衣应用的禁令于当地时间12 月 2日正式施行。 欧盟委员会表示，近年来AI脱衣应用日益普及，未经同意生成的私密影像属于性暴力和虐待行为，尤其容易对女性造成…",
+      "tag": "AI产品",
+      "id": 8
+    },
+    {
+      "title": "我国拟制定标准规范人形机器人伦理设计要求：开机持续提示机器人身份、限制过度情感陪伴等",
+      "url": "https://www.ithome.com/1/036/037.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "工业和信息化部12 月 2日发布公示，将公开征求《人形机器人伦理设计要求》强制性国家标准制修订计划项目意见。 本次拟制定的标准旨在建立覆盖人形机器人全生命周期的统一伦理设计底线与技术管控体系，补齐国内…",
+      "tag": "机器人",
+      "id": 9
+    },
+    {
+      "title": "AI四周年，人类在焦虑什么？",
+      "url": "https://www.tmtpost.com/8226200.html",
+      "source": "钛媒体",
+      "source_icon": "🟠",
+      "summary": "AI四周年，人类在焦虑什么？",
+      "tag": "AI产品",
+      "id": 10
+    }
+  ]
+}
