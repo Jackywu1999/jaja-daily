@@ -1,0 +1,90 @@
+{
+  "date": "2026-12-04",
+  "generated_at": "2026-12-04T05:57:11.831311+08:00",
+  "category": "餐饮零售 & AI科技",
+  "total": 9,
+  "editor_note": "今天共精选 9 条。AI科技板块：DeepSeek 发布开源 AI 风险管等动态持续发酵。",
+  "items": [
+    {
+      "title": "DeepSeek 发布开源 AI 风险管控文件：设三道“防线”，或为未来更强模型设开源门槛",
+      "url": "https://www.ithome.com/1/036/622.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "DeepSeek 官网透明度中心显示，DeepSeek在本月发布了一份名为《 DeepSeekAI系统性风险管理政策摘要》文件。 文件提到，随着人工智能技术与创新的快速发展，模型能力大幅跃升。",
+      "tag": "大模型",
+      "id": 1
+    },
+    {
+      "title": "小米 AI 眼镜 Pro 外观曝光：新增眼动识别，有望 12 月 10 日发布",
+      "url": "https://www.ithome.com/1/036/621.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "据微信公众号“XR Vision”今日爆料，小米AI 眼镜二代将于 12 月 10日发布，定名为小米AI 眼镜Pro，外观与一代产品差别不大。",
+      "tag": "AI产品",
+      "id": 2
+    },
+    {
+      "title": "MiniMax 旗舰模型 M4 发布：长程编码性能明显提升，适配华为 950DT 及平头哥真武 M890 等国产芯片",
+      "url": "https://www.ithome.com/1/036/619.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "MiniMax今日正式发布其新一代原生多模态大模型M4，并首发上线MiniMaxCode。MiniMax 承诺将在完成内部及第三方安全评测后继续开放模型权重。",
+      "tag": "大模型",
+      "id": 3
+    },
+    {
+      "title": "大厂“模型自由”终结：一场用组织换数据的静默交易",
+      "url": "https://www.tmtpost.com/8225051.html",
+      "source": "钛媒体",
+      "source_icon": "🟠",
+      "summary": "腾讯传闻与阿里、字节动作显示，大厂正以权限管控把AI变为组织基础设施，用内部工作流换反馈数据；模型自由收窄，竞争转向企业场景，但内部闭环易致评测失真与效率损耗。",
+      "tag": "大模型",
+      "id": 4
+    },
+    {
+      "title": "法国总统马克龙：欧洲必须参与 AI 竞争，不能只做中美技术的消费者",
+      "url": "https://www.ithome.com/1/036/638.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "法国总统马克龙今日在法国巴黎大皇宫出席第二届Adopt AI峰会。他在讲话中表示，为应对中美竞争，欧洲必须打造自己的人工智能。",
+      "tag": "AI产品",
+      "id": 5
+    },
+    {
+      "title": "299 美元：Meta 正式推出 Muse Charm AI 随身设备",
+      "url": "https://www.ithome.com/1/036/635.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "Meta今日正式推出 MuseCharm，售价 299美元",
+      "tag": "AI产品",
+      "id": 6
+    },
+    {
+      "title": "OWC 推出 ThunderBay Dual 双盘位雷电 5 RAID 硬盘盒，最高可扩容 64TB",
+      "url": "https://www.ithome.com/1/036/631.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "OWC（OtherWorldComputing）今日宣布推出ThunderBay Dual硬盘盒，该产品采用双盘位设计，带有雷电 5 接口。",
+      "tag": "AI产品",
+      "id": 7
+    },
+    {
+      "title": "超40亿融资，对话OceanBase CTO 杨传辉：数据库如何被AGENT重做？",
+      "url": "https://www.tmtpost.com/8227256.html",
+      "source": "钛媒体",
+      "source_icon": "🟠",
+      "summary": "当数据库的用户从人变成Agent。",
+      "tag": "AI投融资",
+      "id": 8
+    },
+    {
+      "title": "给工程机械设备“换脑”：三一集团向AI原生机器人公司转型",
+      "url": "https://www.tmtpost.com/8227288.html",
+      "source": "钛媒体",
+      "source_icon": "🟠",
+      "summary": "市场更为关注的是，这家装备制造企业在用“AI原生”重新定义自己后，未来它交出的那台无人装载机，能够被数据驱动着在矿山、港口和工地上，稳定地“接活”。",
+      "tag": "机器人",
+      "id": 9
+    }
+  ]
+}
