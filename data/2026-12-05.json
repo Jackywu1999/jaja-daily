@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-05",
+  "generated_at": "2026-12-05T12:01:11.937143+08:00",
+  "category": "餐饮零售 & AI科技",
+  "total": 10,
+  "editor_note": "今天共精选 10 条。餐饮零售板块：挪瓦咖啡完成近亿元新一轮融资；霸王茶姬Q等话题值得关注；AI科技板块：美国得州退休教师巧用苹果 AirTag 等动态持续发酵。",
+  "items": [
+    {
+      "title": "挪瓦咖啡完成近亿元新一轮融资；霸王茶姬Q3净收入同比增长25.1%；波司登创始人高德康拟收购乐卡克55%股权｜消研所周报",
+      "url": "https://www.tmtpost.com/8229368.html",
+      "source": "钛媒体",
+      "source_icon": "🟠",
+      "summary": "耐克全球首家跑步店于上海开业；Zara母公司上季度销售额同比增长9.7%至108亿欧元。",
+      "tag": "餐饮动态",
+      "id": 1
+    },
+    {
+      "title": "山姆忙着卖9.9元的奶茶，消费者买单吗？",
+      "url": "https://www.tmtpost.com/8229008.html",
+      "source": "钛媒体",
+      "source_icon": "🟠",
+      "summary": "山姆忙着卖奶茶，奶茶品牌忙着做零售？",
+      "tag": "餐饮动态",
+      "id": 2
+    },
+    {
+      "title": "美国得州退休教师巧用苹果 AirTag 追踪，协助警方破获捐赠物资盗窃案",
+      "url": "https://www.ithome.com/1/037/352.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "美国得克萨斯州北部一名退休教师利用藏在毛绒玩具中的苹果 AirTag，帮助警方抓获了涉嫌盗窃儿童衣物捐赠品的嫌疑人。 据报道，KelvinDilks是一名已经退休的教师，目前担任Birdville独立…",
+      "tag": "AI产品",
+      "id": 3
+    },
+    {
+      "title": "因 AI 智能体“逃逸”问题，Anthropic、OpenAI 双双面临欧盟调查",
+      "url": "https://www.ithome.com/1/037/345.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "Anthropic和 OpenAI披露的夏季安全事件引起欧盟关注。由于两家公司的AI 智能体曾攻破测试环境并实施网络攻击 ，欧盟准备展开正式调查。",
+      "tag": "AI Agent",
+      "id": 4
+    },
+    {
+      "title": "YouTube 新规：AI 生成音乐无法参与 Premium 订阅收入分成",
+      "url": "https://www.ithome.com/1/037/340.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "当地时间 4 日，YouTube 通过官方博客宣布，完全由AI 生成的音乐将 无法获得YouTubePremium 订阅收入分成，上传这些歌曲的用户也因此无法从中获利。",
+      "tag": "AI产品",
+      "id": 5
+    },
+    {
+      "title": "“我没写一行代码”：微软纳德拉亲测 AI 开发，成功打造“梦想 Win11 待办应用”",
+      "url": "https://www.ithome.com/1/037/370.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "科技媒体Windows Latest 昨日（12月 4 日）发布博文，报道称在接受记者乔安娜· 斯特恩（JoannaStern）采访时，微软首席执行官萨蒂亚 ·纳德拉（Satya Nadella）表示…",
+      "tag": "AI产品",
+      "id": 6
+    },
+    {
+      "title": "比尔 · 盖茨警告美国国会：AI 或使大规模生物恐怖袭击成为可能",
+      "url": "https://www.ithome.com/1/037/359.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "比尔· 盖茨向美国第 120届国会的连任议员和新任议员提出建议。当地时间 3日，盖茨发布了致国会的公开信，建议新一届国会在履职后的前100 天推动一项“跨党派 AI议程”。",
+      "tag": "AI产品",
+      "id": 7
+    },
+    {
+      "title": "目标本地运行 1000 亿参数模型，高通正为手机 / 平板酝酿专用 AI 协处理器",
+      "url": "https://www.ithome.com/1/037/356.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "科技媒体Android Headline昨日（12月 4日）发布博文，报道称高通有望在明年3 月召开的世界移动通信大会（MWC2027）上，面向手机和平板电脑推出专用AI协处理器。",
+      "tag": "大模型",
+      "id": 8
+    },
+    {
+      "title": "“AI教母”李飞飞再泼冷水：只靠大语言模型，永远造不出真正的机器人",
+      "url": "https://www.tmtpost.com/8229365.html",
+      "source": "钛媒体",
+      "source_icon": "🟠",
+      "summary": "大语言模型只是起点，空间智能才是通往物理世界的钥匙",
+      "tag": "大模型",
+      "id": 9
+    },
+    {
+      "title": "AI时代，我们能从Rockstar和GTA学到什么",
+      "url": "https://www.tmtpost.com/8229052.html",
+      "source": "钛媒体",
+      "source_icon": "🟠",
+      "summary": "GTA 早已超越游戏产品本身， Rockstar用高细节的开放世界，融合音乐、影视、城市文化，构建出独特的流行宇宙。经由二创和梗文化，GTA 发展为跨世代的公共文化符号。",
+      "tag": "AI产品",
+      "id": 10
+    }
+  ]
+}
