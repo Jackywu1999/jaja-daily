@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-10",
+  "generated_at": "2026-12-10T18:59:47.407906+08:00",
+  "category": "餐饮零售 & AI科技",
+  "total": 10,
+  "editor_note": "今天共精选 10 条。AI科技板块：雷神科技确认参展 CES 2027，全场等动态持续发酵。",
+  "items": [
+    {
+      "title": "雷神科技确认参展 CES 2027，全场景电竞与 AI 算力硬件同台亮相",
+      "url": "https://www.ithome.com/1/040/024.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "雷神科技官方宣布，将参加于2027 年 1 月 6 日至 9日在美国拉斯维加斯举行的2027 年国际消费电子展（CES2027），展位位于拉斯维加斯会议中心（LVCC）CentralHall22145。",
+      "tag": "AI算力",
+      "id": 1
+    },
+    {
+      "title": "雷军晒小米 AI 眼镜 Pro 智能识别能力：提供金融级虹膜支付，支付宝确认支持 AI 付功能",
+      "url": "https://www.ithome.com/1/040/023.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "小米创办人、董事长兼CEO雷军今日发布视频，介绍了小米AI 眼镜 Pro智能识别功能。 据雷军介绍，小米AI 眼镜 Pro可识别翻译菜单，并提供金融级虹膜支付能力。",
+      "tag": "AI产品",
+      "id": 2
+    },
+    {
+      "title": "华为智能门锁 2 Pro 尊享版开售：AI 3D 人脸识别 3.0 + 掌静脉解锁，到手价 2720 元",
+      "url": "https://www.ithome.com/1/040/009.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "华为智能门锁2 Pro尊享版今日正式开售，建议零售价 3199 元，当前享479元优惠，到手价 2720 元。京东 华为（HUAWEI）智能门锁 2Pro尊享版 2720 元 直达链接据介绍，华为智能…",
+      "tag": "AI产品",
+      "id": 3
+    },
+    {
+      "title": "个人Agent，需要专属硬件吗？",
+      "url": "https://www.tmtpost.com/8235774.html",
+      "source": "钛媒体",
+      "source_icon": "🟠",
+      "summary": "争夺入口，自研硬件并非唯一方式。",
+      "tag": "AI Agent",
+      "id": 4
+    },
+    {
+      "title": "G7易流翟学魂：不造机器人的物理AI，让现场的人被看见、有帮手、有回报 | 2026 T-EDGE",
+      "url": "https://www.tmtpost.com/8234210.html",
+      "source": "钛媒体",
+      "source_icon": "🟠",
+      "summary": "物流行业的服务看不见摸不着，但AI使它看得见摸得着。",
+      "tag": "机器人",
+      "id": 5
+    },
+    {
+      "title": "CDPR 确认 AI 工具可提升开发效率，《赛博朋克 2077》暂时不会有新 DLC",
+      "url": "https://www.ithome.com/1/040/057.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "CDProjekt RED 首席财务官PiotrNielubowicz近日接受路透社采访时表示，公司计划开发生成式AI工具，以提升工作效率。",
+      "tag": "AI产品",
+      "id": 6
+    },
+    {
+      "title": "DeepSeek 被曝正寻求 2500 亿美元 IPO 估值：计划春节前递交上市申请，2027 年冲刺科创板",
+      "url": "https://www.ithome.com/1/040/041.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "DeepSeek正寻求约 2,500亿美元",
+      "tag": "大模型",
+      "id": 7
+    },
+    {
+      "title": "广汽传祺向往 S7 PHEV 获推 OTA 7.0 更新：同级首搭 Momenta R7 世界模型",
+      "url": "https://www.ithome.com/1/040/039.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "广汽传祺今日发文，宣布传祺向往S7 PHEV 开始分批推送 OTA7.0 版本更新。此次升级的核心是将辅助驾驶模型从MomentaR6 迭代至 R7世界模型，向往S7也是该模型首个搭载于插电混动车型的…",
+      "tag": "大模型",
+      "id": 8
+    },
+    {
+      "title": "钛媒体「最佳具身智能企业」揭榜 | 2026 EDGE AWARDS",
+      "url": "https://www.tmtpost.com/8235984.html",
+      "source": "钛媒体",
+      "source_icon": "🟠",
+      "summary": "评选聚焦人形机器人、具身大模型与灵巧操作等最受关注的方向。",
+      "tag": "机器人",
+      "id": 9
+    },
+    {
+      "title": "全球算力吃紧，中东抢建AI：中美巨头的AI生意场",
+      "url": "https://www.tmtpost.com/8235812.html",
+      "source": "钛媒体",
+      "source_icon": "🟠",
+      "summary": "全球性的AI规则将会出现。",
+      "tag": "AI算力",
+      "id": 10
+    }
+  ]
+}
