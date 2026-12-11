@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-11",
+  "generated_at": "2026-12-11T19:53:22.526724+08:00",
+  "category": "餐饮零售 & AI科技",
+  "total": 10,
+  "editor_note": "今天共精选 10 条。餐饮零售板块：山姆美团阿里，猛攻前置仓等话题值得关注；AI科技板块：微信视觉团队开源全模态向量模型 WeMM等动态持续发酵。",
+  "items": [
+    {
+      "title": "山姆美团阿里，猛攻前置仓",
+      "url": "https://www.tmtpost.com/8237375.html",
+      "source": "钛媒体",
+      "source_icon": "🟠",
+      "summary": "前置仓为何成了商业巨头争抢的香饽饽？‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍‍",
+      "tag": "零售动态",
+      "id": 1
+    },
+    {
+      "title": "不想变老的打工人，把山姆399元的抗炎三件套买火了",
+      "url": "https://www.tmtpost.com/8237357.html",
+      "source": "钛媒体",
+      "source_icon": "🟠",
+      "summary": "不想变老的打工人，把山姆399元的抗炎三件套买火了",
+      "tag": "零售动态",
+      "id": 2
+    },
+    {
+      "title": "微信视觉团队开源全模态向量模型 WeMM-Embedding-Omni，不仅能看视频帧还能听声音",
+      "url": "https://www.ithome.com/1/040/675.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "腾讯微信视觉团队12 月 9日发布技术报告、10日在 GitHub 与 HuggingFace上线WeMM-Embedding-Omni ，这是一套可以把文本、图片、视觉文档、音频、视频映射进同一向量…",
+      "tag": "大模型",
+      "id": 3
+    },
+    {
+      "title": "AMD 与 ComfyUI 合作，Radeon AI PRO R9700 视频生成提速多达 84%",
+      "url": "https://www.ithome.com/1/040/622.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "AMD在其当地时间本月 9日发布的博客中展示了该企业与开源人工智能引擎ComfyUI的合作成果：通过双方以及开源社区的共同努力，Radeon AI PRO R9700专业显卡在视频、图片、音乐生成上都…",
+      "tag": "AIGC",
+      "id": 4
+    },
+    {
+      "title": "高德联合北京天文馆发布全球首个全模态实时交互 AI 星空地图，可指引寻星、实时讲解眼前星空",
+      "url": "https://www.ithome.com/1/040/620.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "高德地图12 月 11日宣布，联合北京天文馆发布AI星空地图，覆盖全部88 个星座及近 3000颗恒星，提供名称、亮度、距离等信息，并支持全模态交互。",
+      "tag": "AI产品",
+      "id": 5
+    },
+    {
+      "title": "AI 时代，孩子还需要培养阅读能力吗？",
+      "url": "https://sspai.com/post/118462",
+      "source": "少数派",
+      "source_icon": "🔵",
+      "summary": "人会选择最省力的路径。那时，不仅是AI的工作原理，连AI的工作产出本身，也将变成「黑箱」。",
+      "tag": "AI产品",
+      "id": 6
+    },
+    {
+      "title": "一句话让机器人学会绘画、下棋：宇树 UnitreeRobotSkills 技能库开源，无需训练模型",
+      "url": "https://www.ithome.com/1/040/732.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "宇树科技今日宣布开源机器人技能框架Unitree RobotSkills，支持R1-A7-D等机器人在开放、复杂的现实环境中完全自主完成多种任务，并进行自我提升。",
+      "tag": "大模型",
+      "id": 7
+    },
+    {
+      "title": "消息称字节预计先推 Seedance 2.6 模型，接招阿里 HappyWan",
+      "url": "https://www.ithome.com/1/040/731.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "阿里巴巴本周推出AI 视频生成模型HappyWan，引发外界关注。据蓝鲸科技今日报道，Seedance 已经在酝酿新模型应战，知情人士称新版本预计不会直接推出 3.0，而是先推出 Seedance 2…",
+      "tag": "大模型",
+      "id": 8
+    },
+    {
+      "title": "仅 887.5g：七彩虹发布 Epoch Air 14 SE 轻薄本，搭载酷睿 5 处理器 315",
+      "url": "https://www.ithome.com/1/040/691.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "七彩虹(Colorful)今日面向海外市场发布了Epoch Air 14 SE轻薄笔记本电脑。其搭载英特尔酷睿5 处理器315，质量仅 887.5g，厚度仅 14.85mm。",
+      "tag": "AI产品",
+      "id": 9
+    },
+    {
+      "title": "AI陪伴硬件出海：如何跨越“三天新鲜感”？｜ 2026 T-EDGE",
+      "url": "https://www.tmtpost.com/8237373.html",
+      "source": "钛媒体",
+      "source_icon": "🟠",
+      "summary": "从弱化语音、强调主动多模态交互的情绪陪伴机器人bibo，到以塔罗、解梦等场景切入的OraOrb，两支团队选择了不同的产品入口，也面临着共同的考验：如何把用户最初的新鲜感，转化为长期的陪伴关系。",
+      "tag": "AI产品",
+      "id": 10
+    }
+  ]
+}
