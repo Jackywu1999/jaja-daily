@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-12",
+  "generated_at": "2026-12-12T20:05:13.946106+08:00",
+  "category": "餐饮零售 & AI科技",
+  "total": 10,
+  "editor_note": "今天共精选 10 条。餐饮零售板块：被挤压的中腰部茶饮：坚守已是胜利等话题值得关注；AI科技板块：神牛推出糖果闪光灯 Rainbow Ca等动态持续发酵。",
+  "items": [
+    {
+      "title": "被挤压的中腰部茶饮：坚守已是胜利",
+      "url": "https://www.tmtpost.com/8237946.html",
+      "source": "钛媒体",
+      "source_icon": "🟠",
+      "summary": "坚持定位、控制规模，也是一种选择。",
+      "tag": "餐饮动态",
+      "id": 1
+    },
+    {
+      "title": "神牛推出糖果闪光灯 Rainbow Candy：重约 37g、单触点设计，168 元",
+      "url": "https://www.ithome.com/1/040/988.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "神牛现已推出糖果闪光灯RainbowCandy，售价 168 元。 这款产品采用通透糖果配色外壳，有活力粉、元气黄两种颜色可选；机身尺寸为40.7 × 40.7 ×33mm，净重约 37g；采用单触点…",
+      "tag": "AI产品",
+      "id": 2
+    },
+    {
+      "title": "音乐生成模型 ACE Music v1 Flash 开源：可在 8GB 显存硬件上运行，最长 10 分钟",
+      "url": "https://www.ithome.com/1/040/982.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "ACEMusic 宣布开源音乐生成模型 ACEMusicv1Flash。该模型是 ACE Music v1专为本地推理训练 的版本，以Qwen3.5 2B为基础，将其改造成循环 Transformer…",
+      "tag": "大模型",
+      "id": 3
+    },
+    {
+      "title": "广汽埃安 2027 款 AION i60 激光雷达版上市三个月，累计交付突破 2 万台",
+      "url": "https://www.ithome.com/1/040/974.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "广汽埃安昨日（11 日）宣布，2027款 AION i60激光雷达版上市三个月，累计交付突破20,684台。 据IT之家此前报道，9月 15日，广汽埃安旗下 2027 款埃安 i60上市 ，共推出 6…",
+      "tag": "AI投融资",
+      "id": 4
+    },
+    {
+      "title": "左手数据、右手整机，鹿明机器人数亿融资后的身份焦虑",
+      "url": "https://www.tmtpost.com/8238148.html",
+      "source": "钛媒体",
+      "source_icon": "🟠",
+      "summary": "谁是具身智能中的“藤真”？",
+      "tag": "AI投融资",
+      "id": 5
+    },
+    {
+      "title": "2026 全球主流 AI 大模型实测盘点",
+      "url": "https://sspai.com/post/120297",
+      "source": "少数派",
+      "source_icon": "🔵",
+      "summary": "从模型能力、订阅价格到用量额度，今年国内和海外大模型都在卷什么？",
+      "tag": "大模型",
+      "id": 6
+    },
+    {
+      "title": "AI 时代，孩子还需要培养阅读能力吗？",
+      "url": "https://sspai.com/post/118462",
+      "source": "少数派",
+      "source_icon": "🔵",
+      "summary": "人会选择最省力的路径。那时，不仅是AI的工作原理，连AI的工作产出本身，也将变成「黑箱」。",
+      "tag": "AI产品",
+      "id": 7
+    },
+    {
+      "title": "工程师让 AI 接管账号 48 小时：交友匹配 49 次，仅两名女性识破",
+      "url": "https://www.ithome.com/1/041/023.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "爱尔兰都柏林一名科技公司软件工程师Maahir Sharma 让 AI智能体接管自己的Hinge 交友软件账号连续 48小时，期间由AI自动浏览用户资料、选择匹配对象并发送消息，最终成功获得49次匹配…",
+      "tag": "AI产品",
+      "id": 8
+    },
+    {
+      "title": "Docker 首席产品官、纳德拉前顾问维洛索指责微软借 AI 安全计划打压开放权重模型",
+      "url": "https://www.ithome.com/1/041/022.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "据Windows Latest报道，曾在微软工作15年、并担任过CEO 萨提亚 · 纳德拉（SatyaNadella）顾问的马特· 维洛索（MatVelloso）近日公开指责微软，称其正借“AI安全计…",
+      "tag": "大模型",
+      "id": 9
+    },
+    {
+      "title": "Meta 与英伟达把 Muse Spark Open 模型预训练提速 4 倍，其中一半来自软件优化",
+      "url": "https://www.ithome.com/1/040/991.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "据PyTorch官方博客昨日更新，Meta的 PyTorch 团队与英伟达联合优化TorchTitan 训练栈后，在NVIDIA Vera RubinNVL72 上，将基于Muse Spark Ope…",
+      "tag": "大模型",
+      "id": 10
+    }
+  ]
+}
