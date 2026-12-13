@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-13",
+  "generated_at": "2026-12-13T17:52:33.777863+08:00",
+  "category": "餐饮零售 & AI科技",
+  "total": 10,
+  "editor_note": "今天共精选 10 条。AI科技板块：SK 集团会长崔泰源驳斥 AI 泡沫论，等动态持续发酵。",
+  "items": [
+    {
+      "title": "SK 集团会长崔泰源驳斥 AI 泡沫论，预测存储芯片需求将保持强劲",
+      "url": "https://www.ithome.com/1/041/182.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "12月 11日，SK 集团会长崔泰源在首尔出席韩国银行与大韩商工会议所联合研讨会并与韩国央行行长申铉松对话，期间驳斥了AI泡沫担忧，预测AI与存储半导体需求均将保持强劲。",
+      "tag": "AI算力",
+      "id": 1
+    },
+    {
+      "title": "三星考虑向韩国 AI 芯片企业 Rebellions 投资约 3000 亿韩元，双方合作关系有望扩展至股权层面",
+      "url": "https://www.ithome.com/1/041/175.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "三星电子正考虑向韩国AI 芯片设计企业 Rebellions投资约3,000亿韩元",
+      "tag": "AI投融资",
+      "id": 2
+    },
+    {
+      "title": "马斯克：手动驾驶燃油车就像骑马时用翻盖手机，自动驾驶电动汽车将承担约 100% 行驶里程",
+      "url": "https://www.ithome.com/1/041/173.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "特斯拉CEO 埃隆・马斯克今日在 X平台回应一位博主关于Cybercab的帖子时表示，手动驾驶燃油车就像骑马时用翻盖手机，完全自动驾驶的电动汽车将承担约 100% 的行驶里程。",
+      "tag": "机器人",
+      "id": 3
+    },
+    {
+      "title": "澳门这场自动驾驶圆桌，三家公司谈的都是全球市场的规模化门槛",
+      "url": "https://www.tmtpost.com/8237015.html",
+      "source": "钛媒体",
+      "source_icon": "🟠",
+      "summary": "人类司机一天开8小时，无人车理论上可以开24小时。",
+      "tag": "机器人",
+      "id": 4
+    },
+    {
+      "title": "实测GPT-6.3 Astra：VibeResearch，等来了它的Persistent Mode",
+      "url": "https://www.tmtpost.com/8238444.html",
+      "source": "钛媒体",
+      "source_icon": "🟠",
+      "summary": "单次任务最长可设置24小时的执行时间。",
+      "tag": "大模型",
+      "id": 5
+    },
+    {
+      "title": "2026 全球主流 AI 大模型实测盘点",
+      "url": "https://sspai.com/post/120297",
+      "source": "少数派",
+      "source_icon": "🔵",
+      "summary": "从模型能力、订阅价格到用量额度，今年国内和海外大模型都在卷什么？",
+      "tag": "大模型",
+      "id": 6
+    },
+    {
+      "title": "AI 时代，孩子还需要培养阅读能力吗？",
+      "url": "https://sspai.com/post/118462",
+      "source": "少数派",
+      "source_icon": "🔵",
+      "summary": "人会选择最省力的路径。那时，不仅是AI的工作原理，连AI的工作产出本身，也将变成「黑箱」。",
+      "tag": "AI产品",
+      "id": 7
+    },
+    {
+      "title": "LG Display 将于 CES 2027 展示新型机器人显示屏，专为人形机器人打造",
+      "url": "https://www.ithome.com/1/041/194.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "LGDisplay昨日宣布，公司将于明年1 月在美国拉斯维加斯的 CES2027 展会上，展示全球首款专为人形机器人打造的Real-FaceDisplay（真实面孔显示屏），同步展示新一代显示解决方案…",
+      "tag": "机器人",
+      "id": 8
+    },
+    {
+      "title": "仙工智能叶杨笙：具身智能不等“ChatGPT 时刻”，先把机器人放进真实场景",
+      "url": "https://www.ithome.com/1/041/190.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "在GEIA中国具身智能与人形机器人创新周上，仙工智能联合创始人叶杨笙在具身智能模型与数据论坛，发表主题演讲《加速场景部署，不再等待具身智能的ChatGPT时刻》。",
+      "tag": "大模型",
+      "id": 9
+    },
+    {
+      "title": "MiniMax 宣布 M Plan 订阅上线 DeepSeek Flash 模型，比 M4 单独运行节省约 72-77%",
+      "url": "https://www.ithome.com/1/041/188.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "MiniMax 今日表示，近期部分用户反馈了M Plan 中的 MiniMax M4消耗速度问题。官方认为，目前解决这个问题的实质是提供不同价格档位的模型选择。但是太多的选择又会造成效果的割裂。",
+      "tag": "大模型",
+      "id": 10
+    }
+  ]
+}
