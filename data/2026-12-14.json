@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-14",
+  "generated_at": "2026-12-14T18:23:41.791238+08:00",
+  "category": "餐饮零售 & AI科技",
+  "total": 10,
+  "editor_note": "今天共精选 10 条。餐饮零售板块：京东与沃尔玛3倍市盈率之差，藏着中国电商等话题值得关注；AI科技板块：谷歌 AI 模型 Gemini 4 明年等动态持续发酵。",
+  "items": [
+    {
+      "title": "京东与沃尔玛3倍市盈率之差，藏着中国电商最大的战略误判",
+      "url": "https://www.tmtpost.com/8239448.html",
+      "source": "钛媒体",
+      "source_icon": "🟠",
+      "summary": "未来十年，大消费平台需要重新把线上线下乃至整个生态贯通起来。",
+      "tag": "零售动态",
+      "id": 1
+    },
+    {
+      "title": "谷歌 AI 模型 Gemini 4 明年 1 月 12 日起对缓存写入涨价，按基础输入 1.25 倍计价",
+      "url": "https://www.ithome.com/1/041/645.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "据谷歌Gemini API的文档与发布日志，2027年 1 月 12日起，Gemini 4全系模型的缓存写入按所在服务档位基础输入价的1.25 倍计费，覆盖 Neon、Carbon、Hydrogen与…",
+      "tag": "大模型",
+      "id": 2
+    },
+    {
+      "title": "Lucid 将召回超 2.7 万辆 Air 电动汽车：副驾安全气囊可能无法展开",
+      "url": "https://www.ithome.com/1/041/644.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "据汽车媒体InsideEVs今天报道，美国汽车制造商Lucid 正在召回超 2.7 万辆Air 电动汽车，原因是安全气囊存在安全隐患。",
+      "tag": "政策监管",
+      "id": 3
+    },
+    {
+      "title": "海光信息预告：明日 HAIC 2026 大会发布芯片新品",
+      "url": "https://www.ithome.com/1/041/643.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "海光信息今日宣布将在明日进行的光合组织2026 人工智能创新大会 (HAIC2026) 上发布芯片新品。 从配图展示的芯片设计来看，新品不太可能是 CPU，更应该是海光深度计算处理器 (DCU)产品 。",
+      "tag": "AI算力",
+      "id": 4
+    },
+    {
+      "title": "Anthropic开始用“纯洁度”给公司、人以及AI打分",
+      "url": "https://www.tmtpost.com/8239840.html",
+      "source": "钛媒体",
+      "source_icon": "🟠",
+      "summary": "你遵从Anthropic的使命，那你就是高“纯洁度”群体",
+      "tag": "AI产品",
+      "id": 5
+    },
+    {
+      "title": "2026 全球主流 AI 大模型实测盘点",
+      "url": "https://sspai.com/post/120297",
+      "source": "少数派",
+      "source_icon": "🔵",
+      "summary": "从模型能力、订阅价格到用量额度，今年国内和海外大模型都在卷什么？",
+      "tag": "大模型",
+      "id": 6
+    },
+    {
+      "title": "AI 时代，孩子还需要培养阅读能力吗？",
+      "url": "https://sspai.com/post/118462",
+      "source": "少数派",
+      "source_icon": "🔵",
+      "summary": "人会选择最省力的路径。那时，不仅是AI的工作原理，连AI的工作产出本身，也将变成「黑箱」。",
+      "tag": "AI产品",
+      "id": 7
+    },
+    {
+      "title": "内存飙涨冲击 AI 芯片成本：消息称韩企 HyperAccel 拟将加速器预期定价上调 50%",
+      "url": "https://www.ithome.com/1/041/679.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "韩媒THE ELEC 当地时间 11日报道称，该国AI ASIC 设计企业HyperAccel计划将其人工智能加速器新品 Bertha的PCIe AIC 预期定价从 5000美元左右提升至最高7500…",
+      "tag": "AI算力",
+      "id": 8
+    },
+    {
+      "title": "豆包工作上线 Seed 2.2 Preview 模型：增加音频输入，多模态理解能力进一步增强",
+      "url": "https://www.ithome.com/1/041/678.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "豆包工作今日宣布上线全新模型Seed 2.2Preview。 官方表示，Seed2.2 Preview 相较于上一代模型增加音频输入 ，多模态理解能力进一步增强。",
+      "tag": "大模型",
+      "id": 9
+    },
+    {
+      "title": "松延动力发布仿生机器人 X-Head 1 全身版，支持多模态仿生交互",
+      "url": "https://www.ithome.com/1/041/665.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "松延动力今日推出全新仿生机器人产品X-Head 1全身版，并发布基于该产品打造的IP形象“默渊”，这是松延动力首次为X-Head 1系列打造完整的仿生身形。",
+      "tag": "大模型",
+      "id": 10
+    }
+  ]
+}
