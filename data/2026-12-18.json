@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-18",
+  "generated_at": "2026-12-18T09:54:32.651283+08:00",
+  "category": "餐饮零售 & AI科技",
+  "total": 10,
+  "editor_note": "今天共精选 10 条。餐饮零售板块：二手电商三国杀：闲鱼守江山、转转抢地盘、等话题值得关注；AI科技板块：谷歌因儿童隐私违规被罚 10 亿美元，最等动态持续发酵。",
+  "items": [
+    {
+      "title": "二手电商三国杀：闲鱼守江山、转转抢地盘、万物新生赚辛苦钱",
+      "url": "https://www.tmtpost.com/8244422.html",
+      "source": "钛媒体",
+      "source_icon": "🟠",
+      "summary": "三者之间存在着激烈的竞争。",
+      "tag": "电商",
+      "id": 1
+    },
+    {
+      "title": "金粒门平替的不是山姆，而是年轻人的“小确幸”",
+      "url": "https://www.tmtpost.com/8243549.html",
+      "source": "钛媒体",
+      "source_icon": "🟠",
+      "summary": "资本没有回来，它只是换了一套算法。",
+      "tag": "零售动态",
+      "id": 2
+    },
+    {
+      "title": "谷歌因儿童隐私违规被罚 10 亿美元，最终允许学校及家长关闭学生 AI 搜索权限",
+      "url": "https://www.ithome.com/1/043/805.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "谷歌宣布，将为学校和家长提供更多管理学生AI功能的权限，允许他们选择关闭Google 搜索中的 AIOverview、AIMode等功能。",
+      "tag": "AI投融资",
+      "id": 3
+    },
+    {
+      "title": "本地跑大模型提速 1.6 倍：谷歌联手英伟达、苹果、英特尔，打通全平台 AI 算力",
+      "url": "https://www.ithome.com/1/043/801.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "谷歌开发者博客昨日（12月 17日）发布博文，宣布携手英伟达、苹果、英特尔公司，增强跨平台端侧推理运行时LiteRT，从而让Gemma 4在电脑上跑得更快、更省电。",
+      "tag": "大模型",
+      "id": 4
+    },
+    {
+      "title": "可以给“大肥鱼”打电话了，DeepSeek 语音聊天功能上线",
+      "url": "https://www.ithome.com/1/043/783.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "DeepSeek 近日迎来功能上新，带来了“语音助手”功能，支持陪聊、回答问题、查信息、帮写、帮分析等能力。 IT之家实测，DeepSeek“语音助手”功能支持音色更换，提供贝壳（百变活泼）、白浪（明…",
+      "tag": "大模型",
+      "id": 5
+    },
+    {
+      "title": "淘宝开店两年多，我开始用 AI 打理自己的生意",
+      "url": "https://sspai.com/post/120090",
+      "source": "少数派",
+      "source_icon": "🔵",
+      "summary": "夫妻兼职开店的第三年，我们不仅对经营有了更成熟的理解，也开始借助AI更从容地应对各种困难。",
+      "tag": "商业洞察",
+      "id": 6
+    },
+    {
+      "title": "用好 AI 的第一步：折腾提示词之前，先搞懂数据安全",
+      "url": "https://sspai.com/post/118379",
+      "source": "少数派",
+      "source_icon": "🔵",
+      "summary": "用任何AI工具之前，先弄清自己的数据从哪来、到哪去，我认为比先学什么技巧都更有长期价值。",
+      "tag": "政策监管",
+      "id": 7
+    },
+    {
+      "title": "人形机器人史上最全面的国家标准将至，工信部等九部门印发指南",
+      "url": "https://www.ithome.com/1/043/827.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "工业和信息化部等九部门今日宣布印发《国家人形机器人产业标准体系建设指南（2026 版）》。 指南提出，到2028年，建成系统科学、协调配套的人形机器人产业标准体系，完成至少 100 项关键标准制定，开…",
+      "tag": "机器人",
+      "id": 8
+    },
+    {
+      "title": "安卓版 OpenAI Skydive 登场：0.1 秒听懂指令，AI 可看菜单找最便宜拉面",
+      "url": "https://www.ithome.com/1/043/817.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "开发者保罗· 罗森（PaoloRosson）昨日（12月 17 日）在 X平台发布推文，展示了在 三星 Galaxy ZFold8 折叠手机上，成功复刻了OpenAI 的 Skydive核心交互功能，…",
+      "tag": "AI产品",
+      "id": 9
+    },
+    {
+      "title": "曝谷歌曾试图以激进手段向儿童强推 Gemini，要求员工别做“乖孩子”“老好人”",
+      "url": "https://www.ithome.com/1/043/810.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "最新披露的谷歌内部文件显示，谷歌计划向儿童大举推广AI 聊天机器人Gemini，激进的推广策略让部分员工感到不安。 员工担心，如果保护措施拖慢推广进度，上级就可能会不赞成。",
+      "tag": "大模型",
+      "id": 10
+    }
+  ]
+}
