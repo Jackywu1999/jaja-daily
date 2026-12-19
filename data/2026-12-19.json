@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-19",
+  "generated_at": "2026-12-19T09:50:39.067279+08:00",
+  "category": "餐饮零售 & AI科技",
+  "total": 10,
+  "editor_note": "今天共精选 10 条。餐饮零售板块：星星人上春晚，泡泡玛特能反弹了吗？等话题值得关注；AI科技板块：Anthropic 前研究员：阿莫迪曾告等动态持续发酵。",
+  "items": [
+    {
+      "title": "星星人上春晚，泡泡玛特能反弹了吗？",
+      "url": "https://www.tmtpost.com/8245774.html",
+      "source": "钛媒体",
+      "source_icon": "🟠",
+      "summary": "从年初Labubu敞开供货，到毛绒挂件超越手办挑起营收大梁，泡泡玛特越来越明显地在“卖稀缺”之外，开辟一条大众节庆和日常礼赠的新战线。",
+      "tag": "商业洞察",
+      "id": 1
+    },
+    {
+      "title": "Anthropic 前研究员：阿莫迪曾告诉员工，OpenAI 的奥尔特曼不是好人",
+      "url": "https://www.ithome.com/1/044/356.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "Anthropic前安全研究员姆里南克 ·夏尔马透露，他一度担心，AnthropicCEO 达里奥 · 阿莫迪对OpenAICEO奥尔特曼的不信任，成了公司为加快开发进度、降低安全标准辩护的理由之一。",
+      "tag": "AI产品",
+      "id": 2
+    },
+    {
+      "title": "可以同时听、说、看！OpenAI GPT-Live-1.2 语音模型深夜炸场",
+      "url": "https://www.ithome.com/1/044/346.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "北京时间今天（19 日）凌晨，OpenAI正式推出GPT-Live-1.2，这是OpenAI迄今最智能、声音最自然 的语音模型，原生支持全双工视频。",
+      "tag": "大模型",
+      "id": 3
+    },
+    {
+      "title": "OpenAI 内部自曝：AI 搞科研开始“自作主张”，一半关键操作根本不告诉人类",
+      "url": "https://www.ithome.com/1/044/347.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "OpenAI昨日（12 月 18日）发布博文，报告称公司内部的 AI智能体正越来越多地替研究人员“拿主意”，而且不少关键决策并未告知人类。",
+      "tag": "AI产品",
+      "id": 4
+    },
+    {
+      "title": "视频大模型，一年跑进决赛圈",
+      "url": "https://www.tmtpost.com/8245860.html",
+      "source": "钛媒体",
+      "source_icon": "🟠",
+      "summary": "最近两周有至少六款AI视频相关模型上线，背后是一个诱人的市场",
+      "tag": "大模型",
+      "id": 5
+    },
+    {
+      "title": "淘宝开店两年多，我开始用 AI 打理自己的生意",
+      "url": "https://sspai.com/post/120090",
+      "source": "少数派",
+      "source_icon": "🔵",
+      "summary": "夫妻兼职开店的第三年，我们不仅对经营有了更成熟的理解，也开始借助AI更从容地应对各种困难。",
+      "tag": "商业洞察",
+      "id": 6
+    },
+    {
+      "title": "GPT-6.3 Astra 救回全盘数据：从 497 个签名里匹配 10 个文件，成功解开电脑 BitLocker 死局",
+      "url": "https://www.ithome.com/1/044/382.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "开发者Anjula Hettige 昨日（12月18 日）在 X平台发布推文，称其调用 OpenAI 的GPT-6.3Astra模型，帮朋友的华硕笔记本找回了系统访问权限。",
+      "tag": "大模型",
+      "id": 7
+    },
+    {
+      "title": "美国国家安全局警告 AI 威胁后，微软宣布将加速部署后量子加密技术",
+      "url": "https://www.ithome.com/1/044/372.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "当地时间18日，微软宣布，加快为旗下关键产品和服务部署安全性更高的后量子加密技术。此前，美国国家安全局警告称，AI 技术突破对密码技术构成重大威胁。",
+      "tag": "政策监管",
+      "id": 8
+    },
+    {
+      "title": "AI 做了哪些关键决策？OpenAI 出题问内部研究人员，正确率仅刚过半",
+      "url": "https://www.ithome.com/1/044/362.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "当地时间18日，OpenAI 披露，研究人员让自家AI工具代为开展实验时，往往连 AI 做了哪些决定都说不清，其中甚至包括他们自己认为最重要的决定。调查结果揭示了 AI行业一个可能日益突出的问题。",
+      "tag": "AI产品",
+      "id": 9
+    },
+    {
+      "title": "机器人数据的下一道关：标准与流动",
+      "url": "https://www.tmtpost.com/8238446.html",
+      "source": "钛媒体",
+      "source_icon": "🟠",
+      "summary": "把训练数据砍掉四分之三，机器人为什么学得反而更好了？",
+      "tag": "机器人",
+      "id": 10
+    }
+  ]
+}
