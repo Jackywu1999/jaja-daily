@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-20",
+  "generated_at": "2026-12-20T09:38:16.681862+08:00",
+  "category": "餐饮零售 & AI科技",
+  "total": 10,
+  "editor_note": "今天共精选 10 条。餐饮零售板块：在欧洲，亚马逊开始学习拼多多等话题值得关注；AI科技板块：OpenAI 承认 GPT-6.3 As等动态持续发酵。",
+  "items": [
+    {
+      "title": "在欧洲，亚马逊开始学习拼多多",
+      "url": "https://www.tmtpost.com/8246313.html",
+      "source": "钛媒体",
+      "source_icon": "🟠",
+      "summary": "显性佣金砍半，亚马逊打算靠什么把钱赚回来？",
+      "tag": "电商",
+      "id": 1
+    },
+    {
+      "title": "一座“藏在背面”的县城，撑起国内1/3的零食产能",
+      "url": "https://www.tmtpost.com/8246306.html",
+      "source": "钛媒体",
+      "source_icon": "🟠",
+      "summary": "对临颍县而言，长久处在产业的“背面”，是一种幸福的烦恼。",
+      "tag": "商业洞察",
+      "id": 2
+    },
+    {
+      "title": "OpenAI 承认 GPT-6.3 Astra 更容易在该停手时继续行动，网传其能还原碎纸文件、猜出手机解锁密码",
+      "url": "https://www.ithome.com/1/044/649.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "OpenAI迄今为止能力最强的 AI模型才发布一周，人们就已经发现了一些令人不安的用途。从还原被碎纸机粉碎的文件，到在看不到手机屏幕的情况下推断出解锁密码，GPT-6.3Astra大幅提升的视觉推理能…",
+      "tag": "大模型",
+      "id": 3
+    },
+    {
+      "title": "美国《新闻周刊》起诉 OpenAI 擅用其数万篇文章训练 ChatGPT，每篇最高索赔 15 万美元",
+      "url": "https://www.ithome.com/1/044/646.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "美国《新闻周刊》（Newsweek）当地时间周四在曼哈顿联邦法院对OpenAI提起拟议集体诉讼，指控该公司未经授权使用其新闻作品训练大语言模型。",
+      "tag": "大模型",
+      "id": 4
+    },
+    {
+      "title": "Anthropic 限制 Claude 协助研究 AI 大模型训练，联合创始人称旨在防止友商开发“安全措施缩水的竞品”",
+      "url": "https://www.ithome.com/1/044/645.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "据外媒The Information报道，Anthropic在当地时间周五进一步限制了旗下 AI助手Claude帮助用户研究如何训练自有大语言模型（LLM）的能力，随即引发依赖Anthropic 技术…",
+      "tag": "大模型",
+      "id": 5
+    },
+    {
+      "title": "淘宝开店两年多，我开始用 AI 打理自己的生意",
+      "url": "https://sspai.com/post/120090",
+      "source": "少数派",
+      "source_icon": "🔵",
+      "summary": "夫妻兼职开店的第三年，我们不仅对经营有了更成熟的理解，也开始借助AI更从容地应对各种困难。",
+      "tag": "商业洞察",
+      "id": 6
+    },
+    {
+      "title": "Perplexity 为苹果 Mac 版客户端上线 Engineering 编程智能体，支持一键导入 Codex 与 Claude Code 配置",
+      "url": "https://www.ithome.com/1/044/664.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "Perplexity本周推出了面向 Mac 用户的 AI编程智能体Perplexity forEngineering，同时为Perplexity Mac应用新增项目、技能及连接器导入功能，支持从Ope…",
+      "tag": "大模型",
+      "id": 7
+    },
+    {
+      "title": "OpenAI 发现更多开发者利用 Codex 接管科研设计决策，多数场合 AI 却未主动告知人类重要调整",
+      "url": "https://www.ithome.com/1/044/660.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "OpenAI 近日公布的一项内部研究显示，其AI智能体正在科研工作中承担越来越多的设计决策任务，但负责监督的研究人员却越来越难以全面掌握这些决策。",
+      "tag": "AI产品",
+      "id": 8
+    },
+    {
+      "title": "22 岁青年在 Anthropic 总部外绝食近 26 天，要求给 Claude 加一行 AI 风险提示",
+      "url": "https://www.ithome.com/1/044/652.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "埃利奥特· 卡伦德（ElliotCallender）已经在美国旧金山市中心一个繁忙的街角驻守了近一个月。当地时间周四，这名22岁的年轻人身穿黑色防寒服，坐在轮椅上，金色的长卷发从条纹头巾下垂落。",
+      "tag": "大模型",
+      "id": 9
+    },
+    {
+      "title": "1年14万亿Token，TCL把AI落地的焦虑搞没了",
+      "url": "https://www.tmtpost.com/8246373.html",
+      "source": "钛媒体",
+      "source_icon": "🟠",
+      "summary": "这条路没有捷径，却走得扎实、走得长远。",
+      "tag": "AI产品",
+      "id": 10
+    }
+  ]
+}
