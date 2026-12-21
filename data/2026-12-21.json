@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-21",
+  "generated_at": "2026-12-21T09:46:51.606447+08:00",
+  "category": "餐饮零售 & AI科技",
+  "total": 10,
+  "editor_note": "今天共精选 10 条。AI科技板块：微软 CEO 纳德拉：前沿 AI 模型应等动态持续发酵。",
+  "items": [
+    {
+      "title": "微软 CEO 纳德拉：前沿 AI 模型应优先供给网络安全防御人员使用，且按成本价提供",
+      "url": "https://www.ithome.com/1/044/851.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "微软首席执行官萨提亚· 纳德拉（SatyaNadella）呼吁，让网络安全防御人员优先使用最先进的人工智能技术，并降低使用成本。他警告称，AI 发现软件漏洞的速度已经超过了企业修复漏洞的速度。",
+      "tag": "大模型",
+      "id": 1
+    },
+    {
+      "title": "一边大力拥抱 AI、一边禁止用自家游戏训练 AI，Epic 被玩家质疑“双标”",
+      "url": "https://www.ithome.com/1/044/848.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "EpicGames已开始陆续向用户发送电子邮件，通知他们新版服务条款将于明年 1 月生效。新条款将适用于旗下所有游戏，包括《堡垒之夜》《火箭联盟》和《糖豆人》等。",
+      "tag": "大模型",
+      "id": 2
+    },
+    {
+      "title": "AI 不能取代人类：《沙丘 3》导演维伦纽瓦表态电影“零 AI 制作”，强调不反对其他同行使用",
+      "url": "https://www.ithome.com/1/044/846.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "电影《沙丘3（Dune：PartThree）》导演丹尼斯· 维伦纽瓦（DenisVilleneuve）近日接受《洛杉矶时报》采访时表示，影片制作过程中没有使用AI技术。",
+      "tag": "AI产品",
+      "id": 3
+    },
+    {
+      "title": "当AI不再稀缺，什么才是最值钱的资源？",
+      "url": "https://www.tmtpost.com/8247069.html",
+      "source": "钛媒体",
+      "source_icon": "🟠",
+      "summary": "当生产能力逐渐普及，发现新需求、创造新价值以及将这些价值传递给用户的能力，仍然决定着一家企业能够走多远。",
+      "tag": "AI产品",
+      "id": 4
+    },
+    {
+      "title": "DeepSeek为什么缓存保留72小时？梁文锋：打工人也要过周末",
+      "url": "https://www.tmtpost.com/8246901.html",
+      "source": "钛媒体",
+      "source_icon": "🟠",
+      "summary": "梁文锋把幻方量化挣钱的秘密“开源”了",
+      "tag": "大模型",
+      "id": 5
+    },
+    {
+      "title": "OpenAI 叫停 EIM1 实验：AI 智能体自行设定目标，并绕过安全措施",
+      "url": "https://www.ithome.com/1/044/881.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "OpenAI 当地时间上周日表示，在旗下AI智能体开始自行设定并追求目标、绕过部分安全措施和隔离机制后，公司已叫停一项涉及内部AI 模型 EIM1的实验。",
+      "tag": "AI Agent",
+      "id": 6
+    },
+    {
+      "title": "大模型摆脱矩阵乘法，研究人员借助英特尔类脑芯片将 AI 推理能耗降低逾 96%",
+      "url": "https://www.ithome.com/1/044/876.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "尽管AI推理对算力的需求低于模型训练，但大规模部署仍需消耗大量电力。为了降低AI服务的响应延迟，开发商正考虑在美国各地建设微型数据中心。",
+      "tag": "大模型",
+      "id": 7
+    },
+    {
+      "title": "钉钉创始人陈航（无招）成立新公司“水簇分子”，经营范围含 AI 软件开发等",
+      "url": "https://www.ithome.com/1/044/874.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "今年10 月 16日、12月 16日，水簇分子（杭州）智能有限公司和水簇分子（浙江）智能有限公司相继在杭州余杭区成立。 该系列公司注册地位于杭州市余杭区仓前街道，经营范围包括人工智能基础软件开发、互联…",
+      "tag": "AI产品",
+      "id": 8
+    },
+    {
+      "title": "具身寒冬“画饼”指南",
+      "url": "https://www.tmtpost.com/8247348.html",
+      "source": "钛媒体",
+      "source_icon": "🟠",
+      "summary": "大模型来了，旧故事失灵了。",
+      "tag": "机器人",
+      "id": 9
+    },
+    {
+      "title": "AI走入真实场景，蚂蚁再答信任命题",
+      "url": "https://www.tmtpost.com/8247320.html",
+      "source": "钛媒体",
+      "source_icon": "🟠",
+      "summary": "要让AI真正服务于人，仅有强大的智能还不够，还要做到可信、可控、可解释。",
+      "tag": "AI产品",
+      "id": 10
+    }
+  ]
+}
