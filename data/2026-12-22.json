@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-22",
+  "generated_at": "2026-12-22T11:39:07.784410+08:00",
+  "category": "餐饮零售 & AI科技",
+  "total": 10,
+  "editor_note": "今天共精选 10 条。餐饮零售板块：中国品牌正在改写商场的鄙视链等话题值得关注；AI科技板块：摩托罗拉 Moto AI Pin 可穿戴等动态持续发酵。",
+  "items": [
+    {
+      "title": "中国品牌正在改写商场的鄙视链",
+      "url": "https://www.tmtpost.com/8248030.html",
+      "source": "钛媒体",
+      "source_icon": "🟠",
+      "summary": "过去，判断一个中国品牌做到了哪一步，我们习惯看它能和谁做邻居。 往后，倒可以看看，谁愿意为了和它做邻居，多付一点租金。",
+      "tag": "零售动态",
+      "id": 1
+    },
+    {
+      "title": "摩托罗拉 Moto AI Pin 可穿戴智能吊坠曝光，集成 16MP 方形摄像头",
+      "url": "https://www.ithome.com/1/045/483.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "外媒MIXED News当地时间昨日曝光了摩托罗拉可穿戴智能吊坠Moto AIPin。这一设备集成 16MP 方形摄像头，支持4K 拍摄和录制(30fps)，具备电子防抖。",
+      "tag": "AI产品",
+      "id": 2
+    },
+    {
+      "title": "Jolla 公布 smartPad 平板电脑：运行 Sailfish OS，可选电子墨水背屏",
+      "url": "https://www.ithome.com/1/045/479.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "芬兰企业Jolla近日公布了数年来的首款平板电脑 smartPad。其搭载Jolla 自家 Linux 发行版SailfishOS（可通过 AppSupport 运行Android 应用），背部可选装…",
+      "tag": "AI产品",
+      "id": 3
+    },
+    {
+      "title": "OpenAI GPT-Ada 新模型击溃英伟达软件护城河，优化旧显卡帮 Kimi 省钱 7200 万美元",
+      "url": "https://www.ithome.com/1/045/470.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "小睡一觉，AI 就把进化的进度条干爆了。 刚刚，OpenAI全新模型 GPT-Ada正式亮相。 写底层内核，它靠软件优化跨代抹平硬件差距，把1 亿美元的 GPU 算力账单砍到2800万美元；搞芯片设计…",
+      "tag": "大模型",
+      "id": 4
+    },
+    {
+      "title": "只会生成逼真画面不算世界模型，智象提出Agentic World Model",
+      "url": "https://www.tmtpost.com/8248224.html",
+      "source": "钛媒体",
+      "source_icon": "🟠",
+      "summary": "数字世界的能力越强，物理世界的短板越明显，世界模型要补的正是这一课。",
+      "tag": "大模型",
+      "id": 5
+    },
+    {
+      "title": "12GB 显存 RTX 3060 显卡跑起 5520 亿参数 DeepSeek，借助 SSD 每秒生成 6 个 Token",
+      "url": "https://www.ithome.com/1/045/534.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "据外媒Tom's Hardware昨日报道，开源推理引擎Magnitude 团队用一张 12GB显存的英伟达GeForce RTX 3060显卡，搭配32GB 内存和一块 PCIe 4.0固态硬盘，在…",
+      "tag": "大模型",
+      "id": 6
+    },
+    {
+      "title": "纽约时报：英伟达黄仁勋被迫低调，其一手扶植的“开源 AI 军团”遭遇监管逆风",
+      "url": "https://www.ithome.com/1/045/529.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "《纽约时报》昨日（12月 21日）发布博文，指出英伟达在过去 1 年力挺开源模型，成为对抗OpenAI 和 Anthropic的重要力量， 但由于黄仁勋的婚外情风波，导致全球AI市场竞争格局面临新一轮…",
+      "tag": "政策监管",
+      "id": 7
+    },
+    {
+      "title": "月之暗面首个 Flash 模型 Kimi K3.2 Flash 发布：百万 Tokens 上下文，针对国产芯片优化适配",
+      "url": "https://www.ithome.com/1/045/486.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "月之暗面Kimi 公众号今天（22日）上午发文宣布正式推出Kimi 3.2Flash，这也是月之暗面的首个Flash模型，旨在实现速度、成本和性能三者之间更好的平衡。",
+      "tag": "大模型",
+      "id": 8
+    },
+    {
+      "title": "AI存储需求暴涨却不扩产能，西部数据详解TrackFlex硬盘切换技术，容量最高增25%",
+      "url": "https://www.tmtpost.com/8244191.html",
+      "source": "钛媒体",
+      "source_icon": "🟠",
+      "summary": "AI工作负载的快速变化，正在给存储采购与部署带来新的挑战。",
+      "tag": "AI产品",
+      "id": 9
+    },
+    {
+      "title": "70个智能体两天交出37万行代码和一颗64位核心，GPT-Ada 演示了什么",
+      "url": "https://www.tmtpost.com/8248787.html",
+      "source": "钛媒体",
+      "source_icon": "🟠",
+      "summary": "重写推理内核，1亿美元硬件投入降至最低2800万美元。",
+      "tag": "大模型",
+      "id": 10
+    }
+  ]
+}
