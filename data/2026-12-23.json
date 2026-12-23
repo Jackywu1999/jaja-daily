@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-23",
+  "generated_at": "2026-12-23T11:01:22.538765+08:00",
+  "category": "餐饮零售 & AI科技",
+  "total": 10,
+  "editor_note": "今天共精选 10 条。餐饮零售板块：【钛晨报】多项政策举措出台，鼓励民营企业等话题值得关注；AI科技板块：智库警告：若企业用 AI 替代员工，英国等动态持续发酵。",
+  "items": [
+    {
+      "title": "【钛晨报】多项政策举措出台，鼓励民营企业参与国家重大项目建设；京东宣布向追觅注资；中国首个“Token自由岛”落地浙江黄龙岛",
+      "url": "https://www.tmtpost.com/8249856.html",
+      "source": "钛媒体",
+      "source_icon": "🟠",
+      "summary": "小红书即将上线众筹功能；腾讯首个金融Personal Agent将于12月底推出；源杰科技签订约24.6亿元大功率激光器芯片订单；阿斯麦：美国会通过MATCH法案暂不会立即改变公司运营；Anthrop…",
+      "tag": "电商",
+      "id": 1
+    },
+    {
+      "title": "智库警告：若企业用 AI 替代员工，英国未来十年每年或损失 1100 亿英镑税收收入",
+      "url": "https://www.ithome.com/1/046/073.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "当地时间22日，英国公共政策研究所估计，如果企业用AI取代员工，利润又流向海外，未来十年内，英国每年可能因此少收 1,100亿英镑",
+      "tag": "AI产品",
+      "id": 2
+    },
+    {
+      "title": "亿咖通宣布 Flyme Auto 3.0 计划 2027 年推出，以智能体架构为核心",
+      "url": "https://www.ithome.com/1/046/071.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "汽车智能全栈解决方案企业亿咖通科技控股今日宣布，公司技术方案全球累计装机量已突破1,300万辆，覆盖19家主机厂、28 个汽车品牌，落地159个市场。",
+      "tag": "AI Agent",
+      "id": 3
+    },
+    {
+      "title": "逆矩阵发布用 AI 设计芯片的框架 PhysisSilicon：号称 20 小时自主迭代对标行业 20 年间性能进展，获蚂蚁集团投资",
+      "url": "https://www.ithome.com/1/046/051.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "北京逆矩阵科技有限公司上周发布了下一代 AI forChipDesign框架 ——PhysisSilicon，将世界模型融入器件设计与仿真流程，将SGT 功率器件的仿真比导通电阻降低51.7%。",
+      "tag": "AI投融资",
+      "id": 4
+    },
+    {
+      "title": "硬刚OpenAI！Claude 5.6双模型齐发，为何越强越受争议？",
+      "url": "https://www.tmtpost.com/8249438.html",
+      "source": "钛媒体",
+      "source_icon": "🟠",
+      "summary": "Claude 5.6双模型发布，为何反遭全网退订？",
+      "tag": "大模型",
+      "id": 5
+    },
+    {
+      "title": "微博 CEO 公开吐槽：Claude 这家公司真是太坏了",
+      "url": "https://www.ithome.com/1/046/087.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "新浪微博CEO 王高飞（@来去之间）昨日（12月22日）发布微博，公开吐槽 Claude 背后公司Anthropic“太坏了”，并质疑其针对中文输入进行“降智”处理。",
+      "tag": "大模型",
+      "id": 6
+    },
+    {
+      "title": "三星 Galaxy 手机测试新 AI 技能：读懂聊天记录，自动完成订餐厅全流程",
+      "url": "https://www.ithome.com/1/046/083.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "科技媒体SamMobile 昨日（12 月 22日）发布博文，通过挖掘One UI 9.5 Beta测试版，发现三星酝酿升级Galaxy AI技能，强化主动协助体验， 有望从“给出下一步建议”升级为“…",
+      "tag": "餐饮动态",
+      "id": 7
+    },
+    {
+      "title": "涉嫌存在 AI 作弊，美国一数学竞赛宣布重赛",
+      "url": "https://www.ithome.com/1/046/082.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "美国教育界近日出现多例借助人工智能在竞赛和考试中作弊的案例。据美国方面22日消息， 美国一项著名的高中生数学竞赛因选手涉嫌存在作弊行为而被迫宣布重赛 。",
+      "tag": "AI产品",
+      "id": 8
+    },
+    {
+      "title": "DeepSeek即将收费，小白一个月顶多花几块钱",
+      "url": "https://www.tmtpost.com/8249035.html",
+      "source": "钛媒体",
+      "source_icon": "🟠",
+      "summary": "1.5亿人免费用的DeepSeek，现在要收钱了",
+      "tag": "大模型",
+      "id": 9
+    },
+    {
+      "title": "2026 AI资本开支的隐秘转身：逾1200亿美元被移出表外，风险由谁兜底",
+      "url": "https://www.tmtpost.com/8246333.html",
+      "source": "钛媒体",
+      "source_icon": "🟠",
+      "summary": "资金投向芯片，风险留给债主。2026年4660亿美元AI交易背后，钱没流向模型。",
+      "tag": "AI投融资",
+      "id": 10
+    }
+  ]
+}
