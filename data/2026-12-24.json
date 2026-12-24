@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-24",
+  "generated_at": "2026-12-24T10:59:19.379504+08:00",
+  "category": "餐饮零售 & AI科技",
+  "total": 10,
+  "editor_note": "今天共精选 10 条。餐饮零售板块：TWOI，女装界的泡泡玛特？等话题值得关注；AI科技板块：AI 掀起华尔街“冰火两重天”：顶尖交易等动态持续发酵。",
+  "items": [
+    {
+      "title": "TWOI，女装界的泡泡玛特？",
+      "url": "https://www.tmtpost.com/8251214.html",
+      "source": "钛媒体",
+      "source_icon": "🟠",
+      "summary": "TWOI，女装界的泡泡玛特？",
+      "tag": "商业洞察",
+      "id": 1
+    },
+    {
+      "title": "京东｜不谈钱先谈人，追觅这份声明赢在哪",
+      "url": "https://www.huxiu.com/article/4916416.html?f=rss",
+      "source": "虎嗅",
+      "source_icon": "🟠",
+      "summary": "本文来自微信公众号：公关人，作者：老杨，原文标题：《京东｜不谈钱先谈人，追觅这份声明赢在哪》 据媒体报道，12月22日上午还有消息说，京东对注资追觅仍在谨慎考虑。",
+      "tag": "电商",
+      "id": 2
+    },
+    {
+      "title": "植脂末衰退，佳禾食品实控人家族离场？",
+      "url": "https://www.huxiu.com/article/4916390.html?f=rss",
+      "source": "虎嗅",
+      "source_icon": "🟠",
+      "summary": "本文来自微信公众号：斑马消费，作者：沈庹 佳禾食品披露控制权或将发生变更的公告一出，如一颗石子砸向水面，在资本市场和行业圈内激起层层涟漪。",
+      "tag": "餐饮动态",
+      "id": 3
+    },
+    {
+      "title": "AI 掀起华尔街“冰火两重天”：顶尖交易员狂涨薪，初级分析师饭碗难保",
+      "url": "https://www.ithome.com/1/046/660.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "彭博社昨日（12月 23日）发布博文，报道称在AI基建融资火爆背景下，引发华尔街金融两极分化， 有人涨薪走上人生新巅峰、有人却饭碗难保。",
+      "tag": "AI产品",
+      "id": 4
+    },
+    {
+      "title": "“我们的老板是 ChatGPT”：当领导用 AI 管人，打工人快被逼疯了",
+      "url": "https://www.ithome.com/1/046/656.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "法新社昨日（12月 23日）报道，越来越多的管理者开始借助AI与团队沟通，从撰写普通邮件到打造AI虚拟形象，不一而足， 但这种做法正引发员工的不信任与反感。",
+      "tag": "大模型",
+      "id": 5
+    },
+    {
+      "title": "Anthropic 惹毛 AI 研究者：杨立昆带头、马斯克力挺，Claude 退订潮已超 30 万美元",
+      "url": "https://www.ithome.com/1/046/671.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "科技媒体newsweek 于 12 月 22日发布博文，报道称开发者社区强烈反对Anthropic限制外部预训练研究行为，兴起名为 DeClaude 的退订Claude 活动，号召用户以取消订阅的方式…",
+      "tag": "大模型",
+      "id": 6
+    },
+    {
+      "title": "剧情丑化奥尔特曼，亚马逊放弃发行 OpenAI 题材电影《Artificial》内幕曝光",
+      "url": "https://www.ithome.com/1/046/670.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "据《华尔街日报》当地时间12 月 23日报道，亚马逊影业最初批准拍摄一部预算为4,500万美元",
+      "tag": "AI产品",
+      "id": 7
+    },
+    {
+      "title": "GPT-6.3 Astra 学会听声辨字：仅靠手机录下的写字声，AI 就能猜出你写了什么",
+      "url": "https://www.ithome.com/1/046/663.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "独立开发者@strangemodels 于 12月21日发布博文，调用OpenAI 的 GPT-6.3Astra 测试， 发现该模型可以只凭书写时发出的声音来还原手写内容。",
+      "tag": "大模型",
+      "id": 8
+    },
+    {
+      "title": "AI进入“会员制”，模型公司开始挑选新一代赢家",
+      "url": "https://www.tmtpost.com/8251461.html",
+      "source": "钛媒体",
+      "source_icon": "🟠",
+      "summary": "模型开放给企业的一段领先窗口期，就像一张视频网站的会员卡。",
+      "tag": "大模型",
+      "id": 9
+    },
+    {
+      "title": "从概念到落地：八家公司亮相硅谷NEX-T 2026，展示AI创新成果",
+      "url": "https://www.tmtpost.com/8249880.html",
+      "source": "钛媒体",
+      "source_icon": "🟠",
+      "summary": "从大胆的创新构想，到实际运行的产品原型，八家公司共同展示了AI如何逐步走出屏幕、融入现实世界的广阔前景。",
+      "tag": "AI产品",
+      "id": 10
+    }
+  ]
+}
