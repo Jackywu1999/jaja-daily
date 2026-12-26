@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-26",
+  "generated_at": "2026-12-26T10:43:05.064950+08:00",
+  "category": "餐饮零售 & AI科技",
+  "total": 10,
+  "editor_note": "今天共精选 10 条。餐饮零售板块：京东纾困追觅背后等话题值得关注；AI科技板块：微软预告 PowerPoint 下月解锁等动态持续发酵。",
+  "items": [
+    {
+      "title": "京东纾困追觅背后",
+      "url": "https://www.tmtpost.com/8253728.html",
+      "source": "钛媒体",
+      "source_icon": "🟠",
+      "summary": "京东注资追觅，布局智能硬件，强化物理世界运营能力。",
+      "tag": "电商",
+      "id": 1
+    },
+    {
+      "title": "沃尔玛新一代门店北京首店开业；必胜汉堡一年拓展至500家；华住会与东航推出联合会员计划｜消研所周报",
+      "url": "https://www.tmtpost.com/8253478.html",
+      "source": "钛媒体",
+      "source_icon": "🟠",
+      "summary": "源氏木语首次对外开放功能沙发完整制造链路；斯凯奇公布2027年跑步品类规划。",
+      "tag": "零售动态",
+      "id": 2
+    },
+    {
+      "title": "负债60亿，“中国优衣库”破产了",
+      "url": "https://www.tmtpost.com/8252775.html",
+      "source": "钛媒体",
+      "source_icon": "🟠",
+      "summary": "下沉市场之王的大溃败",
+      "tag": "零售动态",
+      "id": 3
+    },
+    {
+      "title": "国货美妆的线下体验店，不是被电商打败的",
+      "url": "https://www.huxiu.com/article/4917153.html?f=rss",
+      "source": "虎嗅",
+      "source_icon": "🟠",
+      "summary": "本文来自微信公众号：发宏商业，作者：发宏商业 副标题：是被“用ROI逻辑管空间”的组织方式打败的。消费者走出商场两小时后，脑子里画不出你的柜台，关店就只是时间问题。",
+      "tag": "电商",
+      "id": 4
+    },
+    {
+      "title": "微软预告 PowerPoint 下月解锁 AI 新功能，PPT 秒变带解说的视频",
+      "url": "https://www.ithome.com/1/047/798.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "科技媒体NeoWin 今天（12 月 26日）发布博文，报道称微软正酝酿升级PowerPoint 的 AI体验，通过Copilot 和 Clipchamp辅助， 把现有幻灯片转换为带旁白的视频。",
+      "tag": "AI产品",
+      "id": 5
+    },
+    {
+      "title": "震惊瘫坐之余，我们如何思考 AI「神迹」",
+      "url": "https://sspai.com/post/121024",
+      "source": "少数派",
+      "source_icon": "🔵",
+      "summary": "祝你能找到内心当中的平和与安宁。",
+      "tag": "AI产品",
+      "id": 6
+    },
+    {
+      "title": "坦言是噱头：AI 语音模型被塞入二维码，支持中文、扫一扫就能朗读",
+      "url": "https://www.ithome.com/1/047/808.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "科技媒体Tom's Hardware 昨日（12月25日）发布博文，报道称尼泊尔AI 团队 Ampixa Labs展示了一项极限压缩实验， 在单个二维码中塞入完整文本转语音（TTS）模型。",
+      "tag": "大模型",
+      "id": 7
+    },
+    {
+      "title": "UNITCOM 饭山 PC 集成折叠支架游戏本配置上新，换装 AMD 锐龙 AI 7 450 处理器",
+      "url": "https://www.ithome.com/1/047/806.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "继今年9 月发布的 英特尔酷睿 Ultra 9处理器185H 款后，日本企业UNITCOM 在年末的 12 月 24日再次通过旗下iiyama PC（饭山PC）品牌推出集成可折叠支架的LEVEL∞游戏…",
+      "tag": "AI产品",
+      "id": 8
+    },
+    {
+      "title": "科技业高管、专家谈求职：AI 时代下，员工要具备批判思维、创造力、判断力",
+      "url": "https://www.ithome.com/1/047/805.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "当地时间24日，据美国CNBC报道，展望2027年，多位企业负责人认为，光会给ChatGPT 或 Claude写提示词，很难在求职时脱颖而出。",
+      "tag": "AI产品",
+      "id": 9
+    },
+    {
+      "title": "Steve Jurvetson Says AI Is “More Like Parenting Than Programming”",
+      "url": "https://www.tmtpost.com/8253796.html",
+      "source": "钛媒体",
+      "source_icon": "🟠",
+      "summary": "\"Welook for companiesthathistory books willbewritten about, likeaTesla or a SpaceX,\"saidSteve Jurvet…",
+      "tag": "AI产品",
+      "id": 10
+    }
+  ]
+}
