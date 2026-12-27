@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-27",
+  "generated_at": "2026-12-27T10:11:09.903722+08:00",
+  "category": "餐饮零售 & AI科技",
+  "total": 10,
+  "editor_note": "今天共精选 10 条。AI科技板块：第三方团队将索尼 PS2 赛车游戏《Ja等动态持续发酵。",
+  "items": [
+    {
+      "title": "第三方团队将索尼 PS2 赛车游戏《Jak X: Combat Racing》手工反编译移植至 PC 平台，另有爱好者利用 AI 辅助为项目加入多人模式",
+      "url": "https://www.ithome.com/1/048/014.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "粉丝团队OpenGOAL 宣布将索尼 PS2时代经典赛车游戏《JakX: Combat Racing（杰克X：战斗赛车）》移植到了PC平台。",
+      "tag": "AI产品",
+      "id": 1
+    },
+    {
+      "title": "表面可能存在液态水：研究人员用 GPT-6.3 Astra 揪出一颗位于恒星宜居带的潜在系外行星",
+      "url": "https://www.ithome.com/1/048/008.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "研究人员Emmett Bicker 借助GPT-6.3Astra 分析了 NASATESS（凌日系外行星巡天卫星）在2018 年至 2025年间收集的数据， 发现一颗位于恒星宜居带的潜在系外行星，其表…",
+      "tag": "大模型",
+      "id": 2
+    },
+    {
+      "title": "Deepseek Harness 0.4.0 首个 rc 版本发布：新增会话全文搜索、辅助模型配置等功能",
+      "url": "https://www.ithome.com/1/047/995.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "深度求索现已在GitHub 发布 DeepseekHarness0.4.0 的首个 rc 版本rc.1，本次更新修复了大量问题，并带来一系列新功能。",
+      "tag": "大模型",
+      "id": 3
+    },
+    {
+      "title": "AI门禁悖论：Anthropic 锁了预训练，自家 AI 却做了 26% 研发",
+      "url": "https://www.tmtpost.com/8254231.html",
+      "source": "钛媒体",
+      "source_icon": "🟠",
+      "summary": "这道门拦的是风险，还是别人的进度？",
+      "tag": "大模型",
+      "id": 4
+    },
+    {
+      "title": "AI圈发起“反Anthropic”运动，中国公司也下场了",
+      "url": "https://www.tmtpost.com/8253935.html",
+      "source": "钛媒体",
+      "source_icon": "🟠",
+      "summary": "StartLux（原点星辉）成为国内首家明确表态“去Anthropic”的AI公司。",
+      "tag": "AI产品",
+      "id": 5
+    },
+    {
+      "title": "震惊瘫坐之余，我们如何思考 AI「神迹」",
+      "url": "https://sspai.com/post/121024",
+      "source": "少数派",
+      "source_icon": "🔵",
+      "summary": "祝你能找到内心当中的平和与安宁。",
+      "tag": "AI产品",
+      "id": 6
+    },
+    {
+      "title": "AI 网络攻击引发恐慌却带火传统打印技术：施乐股价一度大涨 42.7%，但仍难改公司长期颓势",
+      "url": "https://www.ithome.com/1/048/023.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "随着AI辅助网络攻击威胁日益加剧，部分企业开始重新审视如何在重大数字系统中断期间保护重要业务信息。《华尔街日报》此前声称一些企业高管已要求员工提前打印重要文件，以应对可能发生的网络中断事件。",
+      "tag": "AI产品",
+      "id": 7
+    },
+    {
+      "title": "索尼 PlayStation 更新隐私政策：可使用玩家个人信息训练 AI，未提供退出选项",
+      "url": "https://www.ithome.com/1/048/017.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "索尼近日通过邮件通知用户更新PlayStation隐私政策，明确表示可能使用玩家个人信息训练AI和机器学习模型。新规已经于今年 9 月生效，但大部分玩家直到最近才收到通知。",
+      "tag": "大模型",
+      "id": 8
+    },
+    {
+      "title": "微软确认 WinXP 经典壁纸“Bliss”现代化致敬版本全程没用 AI，由团队成员利用业余时间手工打造",
+      "url": "https://www.ithome.com/1/048/015.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "微软设计副总裁Diego Baca发文，披露微软 Windows XP经典壁纸“Bliss”的现代化致敬版本制作过程并没有使用AI，完全是由团队成员利用业余时间手工制作。",
+      "tag": "AI产品",
+      "id": 9
+    },
+    {
+      "title": "沉迷AI的老板们，生意更好做了吗？",
+      "url": "https://www.tmtpost.com/8254088.html",
+      "source": "钛媒体",
+      "source_icon": "🟠",
+      "summary": "活干快了，钱没多赚。",
+      "tag": "AI产品",
+      "id": 10
+    }
+  ]
+}
