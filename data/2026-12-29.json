@@ -1,0 +1,99 @@
+{
+  "date": "2026-12-29",
+  "generated_at": "2026-12-29T12:31:44.895721+08:00",
+  "category": "餐饮零售 & AI科技",
+  "total": 10,
+  "editor_note": "今天共精选 10 条。餐饮零售板块：战魔田默｜一家门店的价值，不能只算卖货的等话题值得关注；AI科技板块：AI 工厂算力底座：摩尔线程发布 MTT等动态持续发酵。",
+  "items": [
+    {
+      "title": "战魔田默｜一家门店的价值，不能只算卖货的账",
+      "url": "https://www.huxiu.com/article/4917915.html?f=rss",
+      "source": "虎嗅",
+      "source_icon": "🟠",
+      "summary": "本文来自微信公众号：商战最优解，作者：战魔田默，原文标题：《战魔田默｜一家门店的价值，不能只算卖货的账》 一家门店赚了钱，企业却可能因此少赚了钱；一家门店亏了钱，企业却可能因为它的存在而多赚了钱。",
+      "tag": "商业洞察",
+      "id": 1
+    },
+    {
+      "title": "中药餐饮，别急着做“万店梦”",
+      "url": "https://www.huxiu.com/article/4917883.html?f=rss",
+      "source": "虎嗅",
+      "source_icon": "🟠",
+      "summary": "本文来自微信公众号：商业评论零售现场，作者：贾贺辉 到了冬天，很多商场的负一楼或写字楼底商，很容易看到这样的门店：招牌上写着药膳、本草、食养，门口摆着一台AI脉诊机。",
+      "tag": "餐饮动态",
+      "id": 2
+    },
+    {
+      "title": "天味食品“吃定”坛坛香",
+      "url": "https://www.huxiu.com/article/4917856.html?f=rss",
+      "source": "虎嗅",
+      "source_icon": "🟠",
+      "summary": "本文来自微信公众号：斑马消费，作者：陈晓京 天味食品持续加码剁椒赛道。半年前，完成对坛坛香科技的控制权收购，日前再次出手进一步巩固对这家剁椒标杆企业的主导权。",
+      "tag": "餐饮动态",
+      "id": 3
+    },
+    {
+      "title": "AI 工厂算力底座：摩尔线程发布 MTT C256 超节点，算力可达 610 PFLOPS",
+      "url": "https://www.ithome.com/1/048/933.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "IT之家12 月 29日现场消息，摩尔线程今日召开MUSA 开发者大会 ·2026（MDC 2026），现场发布MTT C256超节点，该产品主打 10 万亿参数模型训推，是AI工厂的算力底座。",
+      "tag": "AI算力",
+      "id": 4
+    },
+    {
+      "title": "摩尔线程 MTT T1000 数据中心级 AI 推理 GPU 发布：192GB 显存，还有 32 卡互联超节点",
+      "url": "https://www.ithome.com/1/048/915.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "IT之家12 月 29日现场消息，在今日的摩尔线程MUSA 开发者大会 ·2026（MDC 2026）中，摩尔线程 MTT T1000 数据中心级AI推理 GPU正式发布。",
+      "tag": "大模型",
+      "id": 5
+    },
+    {
+      "title": "都在劝你「睡大觉」等更强的 AI，年轻人真能躺平吗？",
+      "url": "https://sspai.com/post/121442",
+      "source": "少数派",
+      "source_icon": "🔵",
+      "summary": "AI 会变成一个越来越大的乘数；而决定这道乘法最终能把你带向何方的，终究是乘号另一边的那个你自己",
+      "tag": "AI产品",
+      "id": 6
+    },
+    {
+      "title": "不止 Claude Desktop：Anthropic 承认 Claude 移动版曾收集用户数据",
+      "url": "https://www.ithome.com/1/048/978.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "近日，多名用户发现Anthropic 在 ClaudeDesktop 应用程序中收集大量个人数据，该公司后续回应称系列措施是针对部分账号进行的反滥用测试，目前已关闭。",
+      "tag": "大模型",
+      "id": 7
+    },
+    {
+      "title": "“令人失望”：曝三星 Galaxy S27 Ultra 手机 3 倍变焦 AI 味太重",
+      "url": "https://www.ithome.com/1/048/977.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "消息源@i冰宇宙 今天（12 月 29 日）在X 平台发布推文，对三星 Galaxy S27 Ultra的 3 倍成像表现表达不满，称其“令人失望”。",
+      "tag": "AI产品",
+      "id": 8
+    },
+    {
+      "title": "蚂蚁灵波完成 60 亿元 A 轮融资，加速具身原生基础模型研发、商业化落地",
+      "url": "https://www.ithome.com/1/048/937.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "蚂蚁灵波科技今日宣布完成60 亿元 A轮融资，20 余家产业和财务投资机构参投， 本轮融资资金将主要用于具身原生基础模型研发以及商业化落地 。",
+      "tag": "大模型",
+      "id": 9
+    },
+    {
+      "title": "这一年，AI办公里的钱、人和时间",
+      "url": "https://www.tmtpost.com/8256163.html",
+      "source": "钛媒体",
+      "source_icon": "🟠",
+      "summary": "这一年，AI办公里的钱、人和时间",
+      "tag": "AI产品",
+      "id": 10
+    }
+  ]
+}
