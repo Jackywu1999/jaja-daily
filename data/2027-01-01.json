@@ -1,0 +1,72 @@
+{
+  "date": "2027-01-01",
+  "generated_at": "2027-01-01T11:28:44.054017+08:00",
+  "category": "餐饮零售 & AI科技",
+  "total": 7,
+  "editor_note": "今天共精选 7 条。AI科技板块：SpaceXSI 开年炸场！Grok 5等动态持续发酵。",
+  "items": [
+    {
+      "title": "SpaceXSI 开年炸场！Grok 5 模型测试版上线：首次回复快 60%，还复刻了曼哈顿",
+      "url": "https://www.ithome.com/1/050/682.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "北京时间今天（1 日）凌晨，SpaceXSI正式推出 Grok 5测试版，首批面向Ultra 订阅用户和受邀测试者开放。根据介绍，换用新模型后，GrokBot 首次回复用户消息的速度提升约60%。",
+      "tag": "大模型",
+      "id": 1
+    },
+    {
+      "title": "微软高管承认 Excel AI 上线初期“不出色”，第三方测试算错高达 22.7 万美元",
+      "url": "https://www.ithome.com/1/050/681.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "在与播客主持人Aakash Gupta的对话中，微软 Office 负责人苏米特 ·乔汉（Sumit Chauhan）坦言，Excel中的 Copilot在刚推出时，产品表现“并不出色”。",
+      "tag": "AI产品",
+      "id": 2
+    },
+    {
+      "title": "AI 训练条款成导火索：微软与声优谈崩，《神鬼寓言》游戏痛失多语种配音",
+      "url": "https://www.ithome.com/1/050/675.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "科技媒体Notebookcheck昨日（2026年 12 月 31日）发布博文，报道称由于配音演员（声优）和微软在AI训练条款上存在分歧， 《神鬼寓言》（Fable）游戏上线后不会提供法语、卡斯蒂利亚…",
+      "tag": "大模型",
+      "id": 3
+    },
+    {
+      "title": "社区速递 172｜徕卡 Q2 Monochrom、国行 Apple 智能与派友 AI 账单",
+      "url": "https://sspai.com/post/121846",
+      "source": "少数派",
+      "source_icon": "🔵",
+      "summary": "除了首页时间流和侧栏的精选展位，少数派Matrix社区还有很多优秀内容因条件所限无法得到有效曝光，因此我们决定重启Matrix周报，并在此基础上添加更多社区内容、作者投稿新玩意呈现给大家。",
+      "tag": "AI产品",
+      "id": 4
+    },
+    {
+      "title": "挑战爱因斯坦与诺奖得主：OpenAI 跨年夜“掀桌子”，开源 55 篇 AI 研究手稿",
+      "url": "https://www.ithome.com/1/050/719.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "在2026 年最后 1天，OpenAI更新其 GitHub数学研究项目，一次性公布55 篇由内部 AI模型生成的研究手稿，涵盖广义相对论、流体力学、牛顿引力与数论四大领域。",
+      "tag": "开源",
+      "id": 5
+    },
+    {
+      "title": "Anthropic 工程负责人就 Claude 收集用户数据公开致歉，承诺加强隐私保护",
+      "url": "https://www.ithome.com/1/050/716.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "Anthropic工程负责人拉胡尔 · 帕蒂尔就旗下Claude系列 AI产品涉及的隐私事件公开道歉，承诺加强隐私保护、开展审计，并加大在隐私保护方面的投入。",
+      "tag": "大模型",
+      "id": 6
+    },
+    {
+      "title": "蔡磊发布致渐冻症病友的 2027 新年公开信：除了胜利别无选择，将全面拥抱人工智能 +",
+      "url": "https://www.ithome.com/1/050/712.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "今天（1 日）上午，渐冻症患者、京东前副总裁蔡磊发布《2027 年蔡磊致渐冻症病友的新年公开信：除了胜利，我们别无选择》。 蔡磊自曝已经近两年没有尝过饭菜的味道，快三年几乎没有离开过卧室。",
+      "tag": "AI产品",
+      "id": 7
+    }
+  ]
+}
