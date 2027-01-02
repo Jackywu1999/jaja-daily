@@ -1,0 +1,99 @@
+{
+  "date": "2027-01-02",
+  "generated_at": "2027-01-02T11:02:34.375479+08:00",
+  "category": "餐饮零售 & AI科技",
+  "total": 10,
+  "editor_note": "今天共精选 10 条。餐饮零售板块：古巴的咖啡产业，为什么输给了蔗糖？等话题值得关注；AI科技板块：Relay 发布 AI 智能体遥控器 R等动态持续发酵。",
+  "items": [
+    {
+      "title": "古巴的咖啡产业，为什么输给了蔗糖？",
+      "url": "https://www.tmtpost.com/8260224.html",
+      "source": "钛媒体",
+      "source_icon": "🟠",
+      "summary": "巴西和哥伦比亚，为什么留住了咖啡？",
+      "tag": "餐饮动态",
+      "id": 1
+    },
+    {
+      "title": "Relay 发布 AI 智能体遥控器 Relay Q：主打按键式语音交互，按住说话松开直接发邮件",
+      "url": "https://www.ithome.com/1/050/864.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "制造商Relay &nbsp;宣布推出一款名为RelayQ 的 AI智能体遥控器，其主打按键式语音交互，能够将用户的口述内容转换为经过整理、润色的文字，还可以通过语音操作电脑应用，早期支持者套装售价为…",
+      "tag": "AI Agent",
+      "id": 2
+    },
+    {
+      "title": "马斯克：同行就该互帮互助，我不介意对手用 Grok 5 搞 AI 研发",
+      "url": "https://www.ithome.com/1/050/862.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "能否拿别家的AI 改进自家的AI？硅谷最近围绕这一问题争论不休。最近，埃隆 · 马斯克也加入了讨论。北京时间 1日凌晨，马斯克透露，即便用户拿Grok 5 去研究 与 SpaceX存在竞争关系的AI，…",
+      "tag": "AI产品",
+      "id": 3
+    },
+    {
+      "title": "“全人类安全”优先：美国候任众议长杰弗里斯呼吁暂停先进 AI 模型研发",
+      "url": "https://www.ithome.com/1/050/858.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "即将出任美国众议院议长的民主党人哈基姆· 杰弗里斯呼吁暂停 AI研发。种种迹象表明，科技巨头与民主党掌控的新一届美国国会即将迎来一场正面较量，而杰弗里斯的表态是迄今最明确的信号。",
+      "tag": "大模型",
+      "id": 4
+    },
+    {
+      "title": "Grok出息了！2.9万个Agent造出曼哈顿，跨年夜杀回第一梯队",
+      "url": "https://www.tmtpost.com/8259885.html",
+      "source": "钛媒体",
+      "source_icon": "🟠",
+      "summary": "22万卡狂飙11天，更大的还在路上。",
+      "tag": "AI Agent",
+      "id": 5
+    },
+    {
+      "title": "魅族 AI 小方块搭载 5000 万像素手机级主摄三星 JN1，纯平背板镜头无突起",
+      "url": "https://www.ithome.com/1/050/877.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "魅族AI 小方块将于 1 月 6 日14:30 发布，官方今日进行预热，宣布新品搭载5000 万像素手机级主摄三星JN1",
+      "tag": "AI产品",
+      "id": 6
+    },
+    {
+      "title": "从氛围编程到人肉代理：英国《卫报》教你读懂 AI 时代 40 个英文“流行语”",
+      "url": "https://www.ithome.com/1/050/871.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "当地时间1 月 1日，英国《卫报》整理了一份术语表，收录了势力日益壮大的AI寡头们向公众灌输的“行话”，详细解释了AI 时代流行的 40个英语词汇的背后含义。",
+      "tag": "AI产品",
+      "id": 7
+    },
+    {
+      "title": "AI 越强律师越忙，美国私营律所就业人数创近 40 年新高",
+      "url": "https://www.ithome.com/1/050/866.htm",
+      "source": "IT之家",
+      "source_icon": "🟢",
+      "summary": "人们一度以为，人工智能的出现将让传统律师事务所成为历史。过去一年，AI 产品越来越普及，功能也越来越强大，私营律所的就业人数却 不降反升，营收大涨 ，律师的工作时长更是创下历史新高。",
+      "tag": "AI产品",
+      "id": 8
+    },
+    {
+      "title": "马斯克的机器人又刷屏了，但两位工程师的发言里藏着2027年的行业趋势",
+      "url": "https://www.tmtpost.com/8260200.html",
+      "source": "钛媒体",
+      "source_icon": "🟠",
+      "summary": "2027年，人形机器人行业要卷什么？特斯拉两位工程师的发言，透露了两个重要方向：全身运控与多机协同。",
+      "tag": "机器人",
+      "id": 9
+    },
+    {
+      "title": "12 Big Calls for 2027: The Great Repricing -- A New Year’s Letter from Jany Hejuan Zhao, Founder & CEO of NextFin.AI",
+      "url": "https://www.tmtpost.com/8259994.html",
+      "source": "钛媒体",
+      "source_icon": "🟠",
+      "summary": "Theworld begins torepriceeverything. Humanityisentering an era inwhichintelligence isgettingcheaper …",
+      "tag": "AI产品",
+      "id": 10
+    }
+  ]
+}
